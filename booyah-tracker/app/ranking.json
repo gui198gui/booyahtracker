@@ -1,11 +1,14 @@
 [
   {
     "name": "bytes",
-    "total": 0,
-    "raids": {},
+    "total": 2,
+    "raids": {
+      "Root of Nightmares: Standard": 1,
+      "Salvation's Edge: Standard": 1
+    },
     "membershipId": "4611686018468753458",
     "membershipType": 3,
-    "lastUpdate": "09/12/2026, 14:40:08"
+    "lastUpdate": "10/12/2026, 05:31:05"
   },
   {
     "name": "who’s trapp?",
@@ -13,7 +16,7 @@
     "raids": {},
     "membershipId": "4611686018450170758",
     "membershipType": 2,
-    "lastUpdate": "09/12/2026, 14:40:12"
+    "lastUpdate": "10/12/2026, 05:31:08"
   },
   {
     "name": "thechibbis",
@@ -21,7 +24,7 @@
     "raids": {},
     "membershipId": "4611686018478886116",
     "membershipType": 2,
-    "lastUpdate": "09/12/2026, 14:40:15"
+    "lastUpdate": "10/12/2026, 05:31:11"
   },
   {
     "name": "killanov",
@@ -29,7 +32,7 @@
     "raids": {},
     "membershipId": "4611686018488837833",
     "membershipType": 3,
-    "lastUpdate": "09/12/2026, 14:40:20"
+    "lastUpdate": "10/12/2026, 05:31:15"
   },
   {
     "name": "Anonyme PT",
@@ -37,7 +40,7 @@
     "raids": {},
     "membershipId": "4611686018430756006",
     "membershipType": 1,
-    "lastUpdate": "09/12/2026, 14:40:23"
+    "lastUpdate": "10/12/2026, 05:31:19"
   },
   {
     "name": "死の予感",
@@ -45,7 +48,7 @@
     "raids": {},
     "membershipId": "4611686018485968615",
     "membershipType": 3,
-    "lastUpdate": "09/12/2026, 14:40:26"
+    "lastUpdate": "10/12/2026, 05:31:24"
   },
   {
     "name": "Feeh",
@@ -53,7 +56,7 @@
     "raids": {},
     "membershipId": "4611686018449541080",
     "membershipType": 1,
-    "lastUpdate": "09/12/2026, 14:40:30"
+    "lastUpdate": "10/12/2026, 05:31:27"
   },
   {
     "name": "Err0r 404 PT",
@@ -61,7 +64,7 @@
     "raids": {},
     "membershipId": "4611686018433432488",
     "membershipType": 1,
-    "lastUpdate": "09/12/2026, 14:40:33"
+    "lastUpdate": "10/12/2026, 05:31:31"
   },
   {
     "name": "Sennin",
@@ -69,7 +72,7 @@
     "raids": {},
     "membershipId": "4611686018476765164",
     "membershipType": 3,
-    "lastUpdate": "09/12/2026, 14:40:37"
+    "lastUpdate": "10/12/2026, 05:31:35"
   },
   {
     "name": "Super",
@@ -77,6 +80,6 @@
     "raids": {},
     "membershipId": "4611686018451070038",
     "membershipType": 2,
-    "lastUpdate": "09/12/2026, 14:40:39"
+    "lastUpdate": "10/12/2026, 05:31:46"
   }
 ]
