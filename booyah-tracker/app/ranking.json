@@ -1,5 +1,15 @@
 [
   {
+    "name": "killanov",
+    "total": 9,
+    "raids": {
+      "Featured Encore: Morgeth: The Pantheon": 9
+    },
+    "membershipId": "4611686018488837833",
+    "membershipType": 3,
+    "lastUpdate": "12/12/2026, 05:17:13"
+  },
+  {
     "name": "bytes",
     "total": 2,
     "raids": {
@@ -8,7 +18,7 @@
     },
     "membershipId": "4611686018468753458",
     "membershipType": 3,
-    "lastUpdate": "11/12/2026, 11:41:08"
+    "lastUpdate": "12/12/2026, 05:17:00"
   },
   {
     "name": "who’s trapp?",
@@ -16,7 +26,7 @@
     "raids": {},
     "membershipId": "4611686018450170758",
     "membershipType": 2,
-    "lastUpdate": "11/12/2026, 11:41:13"
+    "lastUpdate": "12/12/2026, 05:17:08"
   },
   {
     "name": "thechibbis",
@@ -24,15 +34,7 @@
     "raids": {},
     "membershipId": "4611686018478886116",
     "membershipType": 2,
-    "lastUpdate": "11/12/2026, 11:41:15"
-  },
-  {
-    "name": "killanov",
-    "total": 0,
-    "raids": {},
-    "membershipId": "4611686018488837833",
-    "membershipType": 3,
-    "lastUpdate": "11/12/2026, 11:41:18"
+    "lastUpdate": "12/12/2026, 05:17:10"
   },
   {
     "name": "Anonyme PT",
@@ -40,7 +42,7 @@
     "raids": {},
     "membershipId": "4611686018430756006",
     "membershipType": 1,
-    "lastUpdate": "11/12/2026, 11:41:22"
+    "lastUpdate": "12/12/2026, 05:17:20"
   },
   {
     "name": "死の予感",
@@ -48,7 +50,7 @@
     "raids": {},
     "membershipId": "4611686018485968615",
     "membershipType": 3,
-    "lastUpdate": "11/12/2026, 11:41:25"
+    "lastUpdate": "12/12/2026, 05:17:24"
   },
   {
     "name": "Feeh",
@@ -56,7 +58,7 @@
     "raids": {},
     "membershipId": "4611686018449541080",
     "membershipType": 1,
-    "lastUpdate": "11/12/2026, 11:41:30"
+    "lastUpdate": "12/12/2026, 05:17:26"
   },
   {
     "name": "Err0r 404 PT",
@@ -64,7 +66,7 @@
     "raids": {},
     "membershipId": "4611686018433432488",
     "membershipType": 1,
-    "lastUpdate": "11/12/2026, 11:41:35"
+    "lastUpdate": "12/12/2026, 05:17:47"
   },
   {
     "name": "Sennin",
@@ -72,7 +74,7 @@
     "raids": {},
     "membershipId": "4611686018476765164",
     "membershipType": 3,
-    "lastUpdate": "11/12/2026, 11:41:39"
+    "lastUpdate": "12/12/2026, 05:17:50"
   },
   {
     "name": "Super",
@@ -80,6 +82,6 @@
     "raids": {},
     "membershipId": "4611686018451070038",
     "membershipType": 2,
-    "lastUpdate": "11/12/2026, 11:41:42"
+    "lastUpdate": "12/12/2026, 05:18:07"
   }
 ]
